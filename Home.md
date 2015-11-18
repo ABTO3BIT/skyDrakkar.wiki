@@ -1,5 +1,5 @@
 <skyDrakkar> framework
-----------------------
+-----------------------
 
 <skyDrakkar> RESTful Web Services framework is a opensource framework for developing in %CENT language
 
@@ -13,21 +13,20 @@ Goals of <skyDrakkar> project can be summarized in the following points:
 
 <skyDrakkar> Web service "get_language.html" example:
 
-http request: http://localhost/service/start?name=/json/get_language&user=customer&rows=1
+http request:
+ 
+    http://localhost/service/start?name=/json/get_language&user=customer&rows=1
 
-http response: {"results":[{"session_id":"1","language":"ENGLISH","active":"1"}
+http response:
 
+    {"results":[{"session_id":"1","language":"ENGLISH","active":"1"}
+ 
 html text file code:
 
-%if "param6" %if
-
-      %set_param7=@this.getExtra("offset")%set_param
-
-
-
-%writedata/json/param0%writedata
-%writedata/json/param1%writedata
-%if "param6" %if
+    
+    %writedata/json/param0%writedata
+    %writedata/json/param1%writedata
+    %if "param6" %if
 
       %set_param7=@this.getExtra("offset")%set_param
       %set_param8=@this.getExtra("rows")%set_param
@@ -57,6 +56,7 @@ html text file code:
         %endif%endif
         {"results":[{"session_id":"%sessionid%sessionid","message":"Data not found","database_message":"%param21%param"}],"status":"ERROR"}
       %endif%endif
-%elseif%elseif
-  {"results":[{"session_id":"%sessionid%sessionid","message":"Invalid username or password"}],"status":"ERROR"}
-%endif%endif
+    %elseif%elseif
+      {"results":[{"session_id":"%sessionid%sessionid","message":"Invalid username or password"}],"status":"ERROR"}
+    %endif%endif
+    
