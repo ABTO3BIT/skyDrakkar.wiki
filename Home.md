@@ -1,5 +1,5 @@
-<**skyDrakkar**> framework
---------------------------
+<skyDrakkar> framework
+----------------------
 
 <skyDrakkar> RESTful Web Services framework is a opensource framework for developing in %CENT language
 
@@ -18,6 +18,12 @@ http request: http://localhost/service/start?name=/json/get_language&user=custom
 http response: {"results":[{"session_id":"1","language":"ENGLISH","active":"1"}
 
 html text file code:
+
+%if "param6" %if
+
+      %set_param7=@this.getExtra("offset")%set_param
+
+
 
 %writedata/json/param0%writedata
 %writedata/json/param1%writedata
