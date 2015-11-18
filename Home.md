@@ -1,12 +1,12 @@
-<skyDrakkar> framework
+&lt;skyDrakkar&gt; framework
 -----------------------
 
-<skyDrakkar> RESTful Web Services framework is a opensource framework for developing in %CENT language
+&lt;skyDrakkar&gt; RESTful Web Services framework is a opensource framework for developing in %CENT language
 
-<skyDrakkar> provides it's own %CENT API for RESTful Web services creation in html text files.
+&lt;skyDrakkar&gt; provides it's own %CENT API for RESTful Web services creation in html text files.
 Easy connects to databases via jdbc drivers, additional functionallity easy provides in personal Java classes.
 
-Goals of <skyDrakkar> project can be summarized in the following points:
+Goals of &lt;skyDrakkar&gt; project can be summarized in the following points:
 
 - Provide %CENT APIs to create powerful RESTful Web services with personal classes in Java.
 - Make it easy to create RESTful Web services without compilations and reloads.
